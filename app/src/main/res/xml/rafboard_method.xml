@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<input-method xmlns:android="http://schemas.android.com/apk/res/android"
+    android:settingsActivity="raf.console.keyboard.MainActivity"
+    android:supportsSwitchingToNextInputMethod="true"
+    android:isDefault="false">
+
+    <!-- English -->
+    <subtype
+        android:label="@string/lang_english"
+        android:imeSubtypeLocale="en_US"
+        android:imeSubtypeMode="keyboard"
+        android:isAsciiCapable="true"
+        android:overridesImplicitlyEnabledSubtype="true" />
+
+    <!-- Русский -->
+    <subtype
+        android:label="@string/lang_russian"
+        android:imeSubtypeLocale="ru_RU"
+        android:imeSubtypeMode="keyboard"
+        android:isAsciiCapable="true" />
+
+    <!-- Татарский (кириллица) -->
+    <subtype
+        android:label="@string/lang_tatar"
+        android:imeSubtypeLocale="tt_RU"
+        android:imeSubtypeMode="keyboard"
+        android:isAsciiCapable="true" />
+
+    <!-- Arabic (RTL) -->
+    <subtype
+        android:label="@string/lang_arabic"
+        android:imeSubtypeLocale="ar"
+        android:imeSubtypeMode="keyboard"
+        android:isAsciiCapable="false" />
+
+    <!-- Hebrew (RTL) -->
+    <subtype
+        android:label="@string/lang_hebrew"
+        android:imeSubtypeLocale="he_IL"
+        android:imeSubtypeMode="keyboard"
+        android:isAsciiCapable="false" />
+
+    <!-- Старотатарский (Old Tatar, Arabic script, RTL) -->
+    <subtype
+        android:label="@string/lang_old_tatar"
+        android:imeSubtypeLocale="ota"
+        android:imeSubtypeMode="keyboard"
+        android:isAsciiCapable="false" />
+</input-method>

@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">RafBoard</string>
+    <string name="lang_english">English</string>
+    <string name="lang_russian">Русский</string>
+    <string name="lang_tatar">Татарский</string>
+    <string name="lang_arabic">العربية</string>
+    <string name="lang_hebrew">עברית</string>
+    <string name="lang_old_tatar">Старотатарский</string>
+
+</resources>
